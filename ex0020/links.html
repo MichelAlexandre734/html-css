@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>links</title>
+    <style>
+        /* # -> id
+        . -> class
+        : pseudo class
+        :: peseudo element
+        > children
+
+        
+        
+        */
+        body{
+            font-family: sans-serif;
+
+        }
+        a{
+            color: red;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        a:visited{
+            color: darkred;
+        }
+        a:hover{
+            color: black;
+            text-decoration: underline;
+        }
+        a:active{
+            color: yellow;
+        }
+        .especial{
+            background-color: rgb(243, 124, 124);
+        }
+        a::before{
+            content: '[link]';
+        }
+        a::after{
+            content: '[link]';
+            text-decoration: none;
+            color: darkgray;
+        }
+
+    </style>
+</head>
+<body>
+    <h1>peronalizando links</h1>
+    <ul>
+        <li><a href="https://www.facebook.com/santosfc" target="_blank">meu perfil do facebook</a></li>
+        <li><a href="https://www.instagram.com/stories/gaby_buzanski53/" target="_blank">meu perfil do instagran</a></li>
+        <li><a href="https://www.youtube.com/watch?v=vMlrcOVr7po&list=PLHz_AreHm4dlUpEXkY1AyVLQGcpSgVF8s&index=22" target="_blank"  class="especial">meu perfil do youtube</a></li>
+    </ul>
+    
+</body>
+</html>

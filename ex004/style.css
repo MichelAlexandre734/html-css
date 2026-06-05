@@ -1,0 +1,28 @@
+body {
+    background-color: black;
+    color: white;
+    font: normal 18pt arial;
+}
+
+h1 {
+    text-align: center;
+}
+
+/* CONTÊINER CENTRALIZADOR */
+.container {
+    display: flex;
+    flex-direction: column; /* um abaixo do outro */
+    align-items: center;    /* centraliza horizontal */
+    gap: 15px;              /* espaço entre elementos */
+}
+
+/* TEXTO */
+.container p {
+    margin: 0;
+}
+
+/* LINK */
+.container a {
+    color: white;
+    text-decoration: underline;
+}

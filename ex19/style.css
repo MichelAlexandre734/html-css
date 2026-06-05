@@ -1,0 +1,34 @@
+@charset "UTF-8";
+body{
+    background-color: #593C31;
+    font-family: 'Courier New', Courier, monospace;
+
+}
+h1{
+    color:#BF8D7A ;
+}
+h2{
+    color: #D9B4A7;
+}
+#principal{
+    text-align: center;
+    background-color:#1D2526 ;
+    color: white
+}
+.basico{
+    background-color: rgb(2, 26, 2);
+    font-weight: bold;
+
+}
+.intermediairo{
+    background-color: rgb(51, 51, 11);
+
+
+}
+.avançado{
+    background-color:rgb(27, 4, 4) ;
+
+}
+.destaque{
+    background-color: rgb(22, 22, 7);
+}

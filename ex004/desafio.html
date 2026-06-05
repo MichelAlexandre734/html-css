@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desafio</title>
+
+    <style>
+        body {
+            background-color: rgb(19, 18, 18);
+            color: white;
+            font-family: Arial, Helvetica, sans-serif;
+
+            /* centraliza tudo na tela */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        /* CAIXA CENTRAL */
+        .container {
+            background-color: #2b2b2b;
+            padding: 30px;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        h1 {
+            margin-bottom: 30px;
+        }
+
+        /* GALERIA 2x2 */
+        .galeria {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            justify-items: center;
+        }
+
+        .galeria img {
+            width: 250px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Vídeos legais para assistir</h1>
+
+        <div class="galeria">
+            <a href="pag02.html"><img src="thumb-js.png" alt="JavaScript"></a>
+            <a href="pag04.html"><img src="thumb-html.png" alt="HTML"></a>
+            <a href="pag05.html"><img src="thumb-hardware.png" alt="Hardware"></a>
+            <a href="pag03.html"><img src="thumb-python.png" alt="Python"></a>
+        </div>
+    </div>
+
+</body>
+</html>
